@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Gmarket Sans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gmarket Sans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-primary: #4F6F00;
+  --color-primary-dark: #2A241A;
+  --color-secondary: #6B7F1A;
+  --color-accent: #DDE8B2;
+  --color-bg-cream: #FAF7EF;
+  --color-white: #FFFFFF;
+  --color-peach: #FFE7DD;
+  --color-gray-soft: #EEF0EA;
+  
+  --font-gmarket: "Gmarket Sans", "Pretendard", "Noto Sans KR", sans-serif;
+  
+  --shadow-soft: 0 4px 15px rgba(60, 85, 0, 0.05);
+  
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html, body, #root {
+    font-family: var(--font-gmarket);
+    background-color: var(--color-bg-cream);
+    color: var(--color-primary-dark);
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
